@@ -1,4 +1,4 @@
-package com.YOURHANDLE.salonslot
+package com.saniyafatima.salonslot
 
 import io.flutter.embedding.android.FlutterActivity
 
